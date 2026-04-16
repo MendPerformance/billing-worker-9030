@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: billing-worker-9030
+  namespace: MendPerformance
+  annotations:
+    github.com/project-slug: MendPerformance/billing-worker-9030
+spec:
+  type: service
+  lifecycle: unknown
+  owner: mend.io
